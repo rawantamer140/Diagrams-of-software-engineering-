@@ -12,7 +12,7 @@ File| Description
 "Level 1 Data Flow Diagram" (level%201%20data%20flow%20diagram.drawio)| Illustrates the flow of data within the system.
 "Entity Relationship Diagram (ERD)" (Untitled%20Diagram%20erd%20diagram.drawio)| Represents entities and their relationships.
 "Class Diagram" (fully%20class%20diagram.png)| Provides a visual representation of classes and their relationships.
-"Use Case Diagram" file:///D:/rawan%20%20iu%20level%203/software%20engineer/project%20software%20engineer/use-case-diagram.html.
+"Use Case Diagram" .
 "Context Diagram Specification" (Context%20Diagram%20Specification%20%282%29.pdf)| Contains the context diagram specification document.
 
 🛠️ Tools Used
